@@ -1,0 +1,18 @@
+{
+  "name": "orbitgate",
+  "version": "0.1.0",
+  "description": "Pay-per-call API gate on Stellar testnet: HTTP 402 challenge, XLM payment, Horizon verification, replay protection.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "demo": "node src/demo.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}
